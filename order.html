@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order | SHEHU PRODUCT</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="order.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<header class="header">
+    <div class="container navbar">
+        <a href="index.html" class="logo">
+            <span>SHEHU</span> PRODUCT
+            <small>,YOUR DAILY MARKET</small>
+        </a>
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-icon"><i class="fas fa-bars"></i></label>
+        <nav class="navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html" >About Us</a>
+            <a href="products.html">Products</a>
+            <a href="order.html" class="active">Order</a>
+            <a href="contact.html">Contact</a>
+            <a href="menu.html">Menu</a>
+        </nav>
+        <a href="order.html" class="nav-button"><i class="fas fa-shopping-bag"></i> Porosit</a>
+    </div>
+</header>
+<main>
+    <section class="page-banner">
+        <div class="container">
+            <span>SHEHU PRODUCT</span>
+            <h1>Bëni porosinë tuaj</h1>
+            <p>Zgjidhni produktet dhe plotësoni të dhënat për porosinë.</p>
+            <div><a href="index.html">Home</a> / Order</div>
+        </div>
+    </section>
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-heading">
+                <span>POROSIA JUAJ</span>
+                <h2>Formulari i porosisë</h2>
+            </div>
+            <form class="order-form" action="mailto:info@shehuproduct.com" method="post" enctype="text/plain">
+                <label for="fullname">Emri dhe mbiemri</label>   
+                <input id="fullname" name="Emri dhe mbiemri" type="text" placeholder="Shkruani emrin tuaj" required>
+                <br>
+                <br>
+                <label for="phone">Numri i telefonit</label>
+                <input id="phone" name="Telefoni" type="tel" placeholder="+383 ..." required>
+                <br>
+                <br>
+                <label for="address">Adresa e dërgesës</label>
+                <input id="address" name="Adresa" type="text" placeholder="Qyteti, rruga, Numri i Shtepise" required>
+                <br>
+                <br>
+                <label for="product">Produkti që dëshironi</label>
+                <input id="product" name="Produkti" type="text" placeholder="p.sh. Mollë, qumësht, bukë..." required>
+                <br>
+                <br>
+                <label for="quantity">Sasia</label>
+                <input id="quantity" name="Sasia" type="number" min="1" value="1" required>
+                <br>
+                <br>
+                <label for="notes">Shënime shtesë</label>
+                <textarea id="notes" name="Shenime" rows="2" placeholder="Shënime për porosinë (opsionale)"></textarea>
+                <br>
+                <br>
+                <button type="submit" class="btn btn-primary">Dërgo porosinë <i class="fas fa-paper-plane"></i></button>
+            </form>
+            <p class="order-note">Shënim: formulari hap programin e email-it për ta dërguar porosinë.</p>
+        </div>
+    </section>
+</main>
+<footer class="footer">
+    <div class="container footer-grid">
+        <div class="footer-about">
+            <a href="index.html" class="footer-logo">SHEHU <span>PRODUCT</span></a>
+            <p>Supermarketi juaj i besuar për produkte të freskëta, cilësi të lartë dhe çmime të favorshme.</p>
+        </div>
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="order.html">Order</a>
+        </div>
+        <div class="footer-contact">
+            <h3>Contact Information</h3>
+            <p><i class="fas fa-phone"></i> +383 48 737 278</p>
+            <p><i class="fas fa-envelope"></i> info@shehuproduct.com</p>
+            <p><i class="fas fa-location-dot"></i> Kosovë, Astrit Bytyqi, 73</p>
+        </div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 SHEHU PRODUCT. All Rights Reserved.</p></div>
+</footer>
+</body>
+</html>
